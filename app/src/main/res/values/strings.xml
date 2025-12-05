@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CardGame</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="name">High or Low Card Game</string>
+    <string name="explanation">\"Guess if the next card is\n  higher or lower. \n  Try to score 10 points!\"\n</string>
+</resources>
