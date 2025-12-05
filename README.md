@@ -1,18 +1,18 @@
-High-Low Card Game
+**High-Low Card Game**
 
 A simple High-Low card game built with Kotlin, Android, and MVVM architecture. Players guess if the next card is higher or lower than the current card. The game keeps score and shows results at the end.
 
-Features
+**Features**
 
 3 Fragments:
 
-StartFragment: Game introduction and start button
+1.StartFragment: Game introduction and start button
 
-GameFragment: Main game interface with card deck and score
+2.GameFragment: Main game interface with card deck and score
 
-ResultFragment: Displays final score
+3.ResultFragment: Displays final score
 
-MVVM Architecture:
+**MVVM Architecture:**
 
 Shared GameViewModel for game state (score, current card, rounds)
 
@@ -20,13 +20,13 @@ LiveData updates UI automatically
 
 RecyclerView: Horizontal card deck display
 
-Automatic Game Over Detection:
+**Automatic Game Over Detection:**
 
 Ends after 13 rounds
 
 Navigates to result screen
 
-Clean Code Structure:
+**Clean Code Structure:**
 
 One ViewModel
 
@@ -34,12 +34,12 @@ One RecyclerView Adapter
 
 Fragments separated for clarity
 
-Screenshots
+**Screenshots**
 
 ![Screenshot](https://github.com/user-attachments/assets/e87570ac-de54-4b58-847e-01f3f55fa9ef)
 
 
-How to Play
+**How to Play**
 
 Press Start to begin the game
 
@@ -49,7 +49,7 @@ Watch your score update automatically
 
 After 13 rounds, see your final score
 
-Tech Stack
+**Tech Stack**
 
 Kotlin
 
@@ -61,18 +61,18 @@ LiveData & ViewModel
 
 RecyclerView
 
-Installation
+**Installation**
 
-Clone the repository:
+1.Clone the repository:
 
 git clone https://github.com/YourUsername/HighLowCardGame.git
 
 
-Open the project in Android Studio
+2.Open the project in Android Studio
 
-Build and run on an Android device or emulator
+3.Build and run on an Android device or emulator
 
-Future Improvements
+**Future Improvements**
 
 Add animations for card flipping
 
